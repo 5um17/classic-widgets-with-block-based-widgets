@@ -1,10 +1,10 @@
 === Classic Widgets with Block-based Widgets ===
 Contributors: 5um17
 Tags: classic widgets, gutenberg widgets, disable gutenberg, block-based-widgets
-Requires at least: 5.8
-Tested up to: 6.7.1
-Requires PHP: 7.0
-Stable tag: 1.0.1
+Requires at least: 5.9
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 1.0.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,6 +28,11 @@ This plugin uses WordPress filters to create a new classic widget screen. That m
 * Activate the plugin and navigate to Appearance > Classic Widgets to manage your widgets.
 
 == Changelog ==
+
+= 1.0.2 - 2026-12-23 =
+* Security: Only users who can manage widgets can now switch between the classic and block-based screens (CVE-2025-58029).
+* Classic Widgets menu is now hidden if the theme does not support widgets.
+* Minimum requirements are now WordPress 5.9 and PHP 7.4.
 
 = 1.0.1 - 2023-02-06 =
 * Fixed text domain issue. Thanks @alexclassroom

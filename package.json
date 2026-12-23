@@ -1,6 +1,6 @@
 {
   "name": "classic-widgets-with-block-based-widgets",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Restore the classic widgets screen as a new menu item without replacing new block-based widgets.",
   "main": "Gruntfile.js",
   "author": "5um17",
